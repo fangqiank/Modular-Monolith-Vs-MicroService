@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Shared/Microservice.Shared.csproj" />
+    <Folder Name="/Services/">
+      <Project Path="Services/Orders.Api/Orders.Api.csproj" />
+      <Project Path="Services/Inventory.Api/Inventory.Api.csproj" />
+      <Project Path="Services/Shipping.Api/Shipping.Api.csproj" />
+    </Folder>
+    <Project Path="ApiGateway/ApiGateway.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1050" width="1400" height="1050">
+  <defs>
+    <linearGradient id="purpleGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#a855f7;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="greenGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#22c55e;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#16a34a;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="orangeGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f97316;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#ea580c;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#2563eb;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0ea5e9;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#0284c7;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="tealGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#42b883;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#35495e;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="grayGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#64748b;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#475569;stop-opacity:1"/>
+    </linearGradient>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#22c55e"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#a855f7"/>
+    </marker>
+    <marker id="arrowOrange" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#f97316"/>
+    </marker>
+    <marker id="arrowSky" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#0ea5e9"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowGray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <style>
+    .flow-line-green { stroke-dasharray: 8, 4; animation: dash-flow-green 0.5s linear infinite; }
+    .flow-line-purple { stroke-dasharray: 8, 4; animation: dash-flow-purple 0.5s linear infinite; }
+    .flow-line-orange { stroke-dasharray: 8, 4; animation: dash-flow-orange 0.5s linear infinite; }
+    .flow-line-sky { stroke-dasharray: 8, 4; animation: dash-flow-sky 0.5s linear infinite; }
+    .flow-line-blue { stroke-dasharray: 8, 4; animation: dash-flow-blue 0.5s linear infinite; }
+    .flow-line-gray { stroke-dasharray: 8, 4; animation: dash-flow-gray 0.5s linear infinite; }
+    @keyframes dash-flow-green { to { stroke-dashoffset: -12; } }
+    @keyframes dash-flow-purple { to { stroke-dashoffset: -12; } }
+    @keyframes dash-flow-orange { to { stroke-dashoffset: -12; } }
+    @keyframes dash-flow-sky { to { stroke-dashoffset: -12; } }
+    @keyframes dash-flow-blue { to { stroke-dashoffset: -12; } }
+    @keyframes dash-flow-gray { to { stroke-dashoffset: -12; } }
+  </style>
+
+  <!-- Background -->
+  <rect width="1400" height="1050" fill="#ffffff"/>
+  <g opacity="0.1">
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-width="0.5"/>
+    </pattern>
+    <rect width="1400" height="1050" fill="url(#grid)"/>
+  </g>
+
+  <!-- Title -->
+  <text x="700" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#1e293b">Modular Monolith vs Microservice / 模块化单体 vs 微服务</text>
+
+  <!-- VS divider -->
+  <text x="700" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#94a3b8">VS</text>
+
+  <!-- ==================== LEFT: MODULAR MONOLITH ==================== -->
+  <text x="340" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0ea5e9">Modular Monolith / 模块化单体</text>
+  <text x="340" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#64748b">Single Process :5245</text>
+
+  <!-- Host container -->
+  <rect x="40" y="115" width="600" height="440" rx="16" fill="#f0f9ff" stroke="#0ea5e9" stroke-width="2.5" stroke-dasharray="8,4"/>
+  <text x="340" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0284c7">Host / ASP.NET Core Host</text>
+
+  <!-- Shared Kernel -->
+  <g transform="translate(60, 155)">
+    <rect x="0" y="0" width="200" height="105" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+    <rect x="0" y="0" width="200" height="30" rx="10" fill="url(#blueGradient)"/>
+    <rect x="0" y="18" width="200" height="12" fill="url(#blueGradient)"/>
+    <text x="100" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#fff">Shared Kernel</text>
+    <text x="100" y="50" text-anchor="middle" font-family="monospace" font-size="10" fill="#3b82f6">Abstractions</text>
+    <text x="100" y="66" text-anchor="middle" font-family="monospace" font-size="10" fill="#3b82f6">DTOs + Events</text>
+    <text x="100" y="82" text-anchor="middle" font-family="monospace" font-size="10" fill="#3b82f6">InMemoryEventPublisher</text>
+    <text x="100" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#94a3b8">IEventPublisher, INotificationHandler</text>
+  </g>
+
+  <!-- Orders Module -->
+  <g transform="translate(290, 155)">
+    <rect x="0" y="0" width="330" height="105" rx="10" fill="#faf5ff" stroke="#a855f7" stroke-width="2"/>
+    <rect x="0" y="0" width="330" height="30" rx="10" fill="url(#purpleGradient)"/>
+    <rect x="0" y="18" width="330" height="12" fill="url(#purpleGradient)"/>
+    <text x="165" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#fff">Orders Module</text>
+    <g transform="translate(10, 38)">
+      <rect x="0" y="0" width="95" height="55" rx="5" fill="#fff" stroke="#e9d5ff" stroke-width="1"/>
+      <text x="47" y="18" text-anchor="middle" font-family="monospace" font-size="9" fill="#a855f7">Domain/</text>
+      <text x="47" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">Order</text>
+      <text x="47" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">OrderLine</text>
+    </g>
+    <g transform="translate(115, 38)">
+      <rect x="0" y="0" width="95" height="55" rx="5" fill="#fff" stroke="#e9d5ff" stroke-width="1"/>
+      <text x="47" y="18" text-anchor="middle" font-family="monospace" font-size="9" fill="#a855f7">Infra/</text>
+      <text x="47" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">OrdersDbContext</text>
+      <text x="47" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">OrderRepository</text>
+    </g>
+    <g transform="translate(220, 38)">
+      <rect x="0" y="0" width="95" height="55" rx="5" fill="#fff" stroke="#e9d5ff" stroke-width="1"/>
+      <text x="47" y="18" text-anchor="middle" font-family="monospace" font-size="9" fill="#a855f7">PublicApi/</text>
+      <text x="47" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">IOrderModuleApi</text>
+      <text x="47" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">OrderModuleApi</text>
+    </g>
+  </g>
+
+  <!-- Inventory Module -->
+  <g transform="translate(60, 280)">
+    <rect x="0" y="0" width="270" height="105" rx="10" fill="#f0fdf4" stroke="#22c55e" stroke-width="2"/>
+    <rect x="0" y="0" width="270" height="30" rx="10" fill="url(#greenGradient)"/>
+    <rect x="0" y="18" width="270" height="12" fill="url(#greenGradient)"/>
+    <text x="135" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#fff">Inventory Module</text>
+    <g transform="translate(10, 38)">
+      <rect x="0" y="0" width="75" height="55" rx="5" fill="#fff" stroke="#dcfce7" stroke-width="1"/>
+      <text x="37" y="18" text-anchor="middle" font-family="monospace" font-size="9" fill="#22c55e">Domain/</text>
+      <text x="37" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">Product</text>
+    </g>
+    <g transform="translate(95, 38)">
+      <rect x="0" y="0" width="75" height="55" rx="5" fill="#fff" stroke="#dcfce7" stroke-width="1"/>
+      <text x="37" y="18" text-anchor="middle" font-family="monospace" font-size="9" fill="#22c55e">Infra/</text>
+      <text x="37" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">InventoryDb</text>
+    </g>
+    <g transform="translate(180, 38)">
+      <rect x="0" y="0" width="80" height="55" rx="5" fill="#fff" stroke="#dcfce7" stroke-width="1"/>
+      <text x="40" y="18" text-anchor="middle" font-family="monospace" font-size="9" fill="#22c55e">PublicApi/</text>
+      <text x="40" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">InventoryApi</text>
+    </g>
+  </g>
+
+  <!-- Shipping Module -->
+  <g transform="translate(350, 280)">
+    <rect x="0" y="0" width="270" height="105" rx="10" fill="#fff7ed" stroke="#f97316" stroke-width="2"/>
+    <rect x="0" y="0" width="270" height="30" rx="10" fill="url(#orangeGradient)"/>
+    <rect x="0" y="18" width="270" height="12" fill="url(#orangeGradient)"/>
+    <text x="135" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#fff">Shipping Module</text>
+    <g transform="translate(10, 38)">
+      <rect x="0" y="0" width="115" height="55" rx="5" fill="#fff" stroke="#fed7aa" stroke-width="1"/>
+      <text x="57" y="18" text-anchor="middle" font-family="monospace" font-size="9" fill="#f97316">PublicApi/</text>
+      <text x="57" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">ShippingModuleApi</text>
+      <text x="57" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#94a3b8">In-Memory</text>
+    </g>
+    <g transform="translate(140, 38)">
+      <rect x="0" y="0" width="115" height="55" rx="5" fill="#fff" stroke="#fed7aa" stroke-width="1"/>
+      <text x="57" y="18" text-anchor="middle" font-family="monospace" font-size="9" fill="#f97316">Domain/</text>
+      <text x="57" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">Shipment</text>
+    </g>
+  </g>
+
+  <!-- Controllers (bottom of Host) -->
+  <g transform="translate(60, 405)">
+    <rect x="0" y="0" width="560" height="55" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="280" y="18" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#475569">Controllers / API Endpoints</text>
+    <text x="100" y="40" text-anchor="middle" font-family="monospace" font-size="10" fill="#a855f7">/api/orders</text>
+    <text x="280" y="40" text-anchor="middle" font-family="monospace" font-size="10" fill="#22c55e">/api/inventory/products</text>
+    <text x="460" y="40" text-anchor="middle" font-family="monospace" font-size="10" fill="#f97316">/api/shipping</text>
+  </g>
+
+  <!-- Monolith Databases -->
+  <g transform="translate(100, 490)">
+    <!-- Order DB -->
+    <g>
+      <ellipse cx="65" cy="10" rx="65" ry="14" fill="#e0e7ff" stroke="#3b82f6" stroke-width="1.5"/>
+      <rect x="0" y="10" width="130" height="35" fill="#e0e7ff" stroke="#3b82f6" stroke-width="1.5"/>
+      <ellipse cx="65" cy="45" rx="65" ry="14" fill="#e0e7ff" stroke="#3b82f6" stroke-width="1.5"/>
+      <line x1="0" y1="10" x2="0" y2="45" stroke="#3b82f6" stroke-width="1.5"/>
+      <line x1="130" y1="10" x2="130" y2="45" stroke="#3b82f6" stroke-width="1.5"/>
+      <text x="65" y="34" text-anchor="middle" font-family="monospace" font-size="10" fill="#2563eb">Order.db</text>
+    </g>
+  </g>
+  <g transform="translate(300, 490)">
+    <!-- Inventory DB -->
+    <g>
+      <ellipse cx="75" cy="10" rx="75" ry="14" fill="#e0e7ff" stroke="#3b82f6" stroke-width="1.5"/>
+      <rect x="0" y="10" width="150" height="35" fill="#e0e7ff" stroke="#3b82f6" stroke-width="1.5"/>
+      <ellipse cx="75" cy="45" rx="75" ry="14" fill="#e0e7ff" stroke="#3b82f6" stroke-width="1.5"/>
+      <line x1="0" y1="10" x2="0" y2="45" stroke="#3b82f6" stroke-width="1.5"/>
+      <line x1="150" y1="10" x2="150" y2="45" stroke="#3b82f6" stroke-width="1.5"/>
+      <text x="75" y="34" text-anchor="middle" font-family="monospace" font-size="10" fill="#2563eb">Inventory.db</text>
+    </g>
+  </g>
+
+  <!-- Monolith in-memory event flow -->
+  <!-- Orders -> Shared (event) -->
+  <path d="M 290 207 L 265 207" stroke="#dcfce7" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 290 207 L 265 207" class="flow-line-green" stroke="#22c55e" stroke-width="3" fill="none" marker-end="url(#arrowGreen)" stroke-linecap="round"/>
+  <text x="278" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#22c55e">Event</text>
+
+  <!-- Shared -> Inventory (handler) -->
+  <path d="M 160 260 L 160 280" stroke="#dcfce7" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 160 260 L 160 280" class="flow-line-green" stroke="#22c55e" stroke-width="3" fill="none" marker-end="url(#arrowGreen)" stroke-linecap="round"/>
+  <text x="183" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#22c55e">InMem</text>
+
+  <!-- Monolith port label -->
+  <g transform="translate(480, 488)">
+    <rect x="0" y="0" width="100" height="24" rx="12" fill="#0ea5e9"/>
+    <text x="50" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#fff">:5245</text>
+  </g>
+
+  <!-- ==================== RIGHT: MICROSERVICES ==================== -->
+  <text x="1060" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#f97316">Microservice / 微服务</text>
+  <text x="1060" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#64748b">Multiple Processes</text>
+
+  <!-- API Gateway -->
+  <g transform="translate(910, 115)">
+    <rect x="0" y="0" width="300" height="55" rx="10" fill="#f0f9ff" stroke="#0ea5e9" stroke-width="2.5"/>
+    <rect x="0" y="0" width="300" height="30" rx="10" fill="url(#skyGradient)"/>
+    <rect x="0" y="18" width="300" height="12" fill="url(#skyGradient)"/>
+    <text x="150" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#fff">API Gateway (YARP)</text>
+    <text x="150" y="48" text-anchor="middle" font-family="monospace" font-size="10" fill="#0284c7">:5000  Reverse Proxy</text>
+  </g>
+
+  <!-- Shared Contracts -->
+  <g transform="translate(910, 188)">
+    <rect x="0" y="0" width="300" height="40" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6,3"/>
+    <text x="150" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#3b82f6">Shared Contracts / 共享契约</text>
+    <text x="150" y="32" text-anchor="middle" font-family="monospace" font-size="9" fill="#64748b">DTOs + Events (NuGet/ProjectRef)</text>
+  </g>
+
+  <!-- Orders.Api -->
+  <g transform="translate(770, 250)">
+    <rect x="0" y="0" width="220" height="130" rx="10" fill="#faf5ff" stroke="#a855f7" stroke-width="2"/>
+    <rect x="0" y="0" width="220" height="30" rx="10" fill="url(#purpleGradient)"/>
+    <rect x="0" y="18" width="220" height="12" fill="url(#purpleGradient)"/>
+    <text x="110" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#fff">Orders.Api</text>
+    <g transform="translate(10, 38)">
+      <rect x="0" y="0" width="95" height="45" rx="5" fill="#fff" stroke="#e9d5ff" stroke-width="1"/>
+      <text x="47" y="16" text-anchor="middle" font-family="monospace" font-size="9" fill="#a855f7">Domain/</text>
+      <text x="47" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">Order + OrderLine</text>
+    </g>
+    <g transform="translate(115, 38)">
+      <rect x="0" y="0" width="95" height="45" rx="5" fill="#fff" stroke="#e9d5ff" stroke-width="1"/>
+      <text x="47" y="16" text-anchor="middle" font-family="monospace" font-size="9" fill="#a855f7">Infra/</text>
+      <text x="47" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">EF Core + SQLite</text>
+    </g>
+    <g transform="translate(10, 92)">
+      <rect x="0" y="0" width="200" height="28" rx="5" fill="#f5f3ff" stroke="#e9d5ff" stroke-width="1"/>
+      <text x="100" y="18" text-anchor="middle" font-family="monospace" font-size="9" fill="#a855f7">HttpClient -> Inventory :5002</text>
+    </g>
+    <rect x="170" y="3" width="45" height="16" rx="8" fill="#7c3aed"/>
+    <text x="192" y="14" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#fff">:5001</text>
+  </g>
+
+  <!-- Inventory.Api -->
+  <g transform="translate(1010, 250)">
+    <rect x="0" y="0" width="230" height="130" rx="10" fill="#f0fdf4" stroke="#22c55e" stroke-width="2"/>
+    <rect x="0" y="0" width="230" height="30" rx="10" fill="url(#greenGradient)"/>
+    <rect x="0" y="18" width="230" height="12" fill="url(#greenGradient)"/>
+    <text x="115" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#fff">Inventory.Api</text>
+    <g transform="translate(10, 38)">
+      <rect x="0" y="0" width="95" height="45" rx="5" fill="#fff" stroke="#dcfce7" stroke-width="1"/>
+      <text x="47" y="16" text-anchor="middle" font-family="monospace" font-size="9" fill="#22c55e">Domain/</text>
+      <text x="47" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">Product</text>
+    </g>
+    <g transform="translate(120, 38)">
+      <rect x="0" y="0" width="100" height="45" rx="5" fill="#fff" stroke="#dcfce7" stroke-width="1"/>
+      <text x="50" y="16" text-anchor="middle" font-family="monospace" font-size="9" fill="#22c55e">Infra/</text>
+      <text x="50" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">EF Core + SQLite</text>
+    </g>
+    <g transform="translate(10, 92)">
+      <rect x="0" y="0" width="210" height="28" rx="5" fill="#f0fdf4" stroke="#dcfce7" stroke-width="1"/>
+      <text x="105" y="18" text-anchor="middle" font-family="monospace" font-size="9" fill="#22c55e">/events/order-created (HTTP)</text>
+    </g>
+    <rect x="175" y="3" width="50" height="16" rx="8" fill="#16a34a"/>
+    <text x="200" y="14" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#fff">:5002</text>
+  </g>
+
+  <!-- Shipping.Api -->
+  <g transform="translate(900, 405)">
+    <rect x="0" y="0" width="220" height="100" rx="10" fill="#fff7ed" stroke="#f97316" stroke-width="2"/>
+    <rect x="0" y="0" width="220" height="30" rx="10" fill="url(#orangeGradient)"/>
+    <rect x="0" y="18" width="220" height="12" fill="url(#orangeGradient)"/>
+    <text x="110" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#fff">Shipping.Api</text>
+    <g transform="translate(10, 38)">
+      <rect x="0" y="0" width="95" height="45" rx="5" fill="#fff" stroke="#fed7aa" stroke-width="1"/>
+      <text x="47" y="16" text-anchor="middle" font-family="monospace" font-size="9" fill="#f97316">Domain/</text>
+      <text x="47" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">Shipment</text>
+      <text x="47" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#94a3b8">In-Memory</text>
+    </g>
+    <g transform="translate(115, 38)">
+      <rect x="0" y="0" width="95" height="45" rx="5" fill="#fff" stroke="#fed7aa" stroke-width="1"/>
+      <text x="47" y="16" text-anchor="middle" font-family="monospace" font-size="9" fill="#f97316">Controller/</text>
+      <text x="47" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">CRUD</text>
+    </g>
+    <rect x="170" y="3" width="45" height="16" rx="8" fill="#ea580c"/>
+    <text x="192" y="14" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#fff">:5003</text>
+  </g>
+
+  <!-- Microservice Databases -->
+  <g transform="translate(790, 530)">
+    <ellipse cx="55" cy="10" rx="55" ry="14" fill="#e0e7ff" stroke="#a855f7" stroke-width="1.5"/>
+    <rect x="0" y="10" width="110" height="35" fill="#e0e7ff" stroke="#a855f7" stroke-width="1.5"/>
+    <ellipse cx="55" cy="45" rx="55" ry="14" fill="#e0e7ff" stroke="#a855f7" stroke-width="1.5"/>
+    <line x1="0" y1="10" x2="0" y2="45" stroke="#a855f7" stroke-width="1.5"/>
+    <line x1="110" y1="10" x2="110" y2="45" stroke="#a855f7" stroke-width="1.5"/>
+    <text x="55" y="34" text-anchor="middle" font-family="monospace" font-size="9" fill="#7c3aed">Order.db</text>
+  </g>
+  <g transform="translate(1010, 530)">
+    <ellipse cx="65" cy="10" rx="65" ry="14" fill="#e0e7ff" stroke="#22c55e" stroke-width="1.5"/>
+    <rect x="0" y="10" width="130" height="35" fill="#e0e7ff" stroke="#22c55e" stroke-width="1.5"/>
+    <ellipse cx="65" cy="45" rx="65" ry="14" fill="#e0e7ff" stroke="#22c55e" stroke-width="1.5"/>
+    <line x1="0" y1="10" x2="0" y2="45" stroke="#22c55e" stroke-width="1.5"/>
+    <line x1="130" y1="10" x2="130" y2="45" stroke="#22c55e" stroke-width="1.5"/>
+    <text x="65" y="34" text-anchor="middle" font-family="monospace" font-size="9" fill="#16a34a">Inventory.db</text>
+  </g>
+
+  <!-- Gateway -> Services flow lines -->
+  <path d="M 1000 170 L 880 250" stroke="#e0f2fe" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 1000 170 L 880 250" class="flow-line-sky" stroke="#0ea5e9" stroke-width="3" fill="none" marker-end="url(#arrowSky)" stroke-linecap="round"/>
+  <text x="920" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#0ea5e9">/api/orders</text>
+
+  <path d="M 1100 170 L 1120 250" stroke="#e0f2fe" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 1100 170 L 1120 250" class="flow-line-sky" stroke="#0ea5e9" stroke-width="3" fill="none" marker-end="url(#arrowSky)" stroke-linecap="round"/>
+  <text x="1135" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#0ea5e9">/api/inventory</text>
+
+  <path d="M 1060 170 L 1020 405" stroke="#e0f2fe" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 1060 170 L 1020 405" class="flow-line-sky" stroke="#0ea5e9" stroke-width="3" fill="none" marker-end="url(#arrowSky)" stroke-linecap="round"/>
+  <text x="1015" y="310" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#0ea5e9">/api/shipping</text>
+
+  <!-- Orders -> Inventory HTTP event -->
+  <path d="M 990 315 L 1010 315" stroke="#dcfce7" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 990 315 L 1010 315" class="flow-line-green" stroke="#22c55e" stroke-width="3" fill="none" marker-end="url(#arrowGreen)" stroke-linecap="round"/>
+  <text x="1000" y="307" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#16a34a">HTTP POST</text>
+
+  <!-- Services -> Databases -->
+  <path d="M 845 380 L 845 530" stroke="#dbeafe" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 845 380 L 845 530" class="flow-line-blue" stroke="#3b82f6" stroke-width="3" fill="none" marker-end="url(#arrowBlue)" stroke-linecap="round"/>
+
+  <path d="M 1125 380 L 1075 530" stroke="#dbeafe" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 1125 380 L 1075 530" class="flow-line-blue" stroke="#3b82f6" stroke-width="3" fill="none" marker-end="url(#arrowBlue)" stroke-linecap="round"/>
+
+  <!-- ==================== COMPARISON TABLE ==================== -->
+  <g transform="translate(40, 600)">
+    <rect x="0" y="0" width="1320" height="220" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="660" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1e293b">Architecture Comparison / 架构对比</text>
+
+    <!-- Header -->
+    <g transform="translate(20, 45)">
+      <rect x="0" y="0" width="350" height="30" rx="6" fill="#e2e8f0"/>
+      <text x="175" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#475569">Dimension / 维度</text>
+      <rect x="360" y="0" width="460" height="30" rx="6" fill="#e0f2fe"/>
+      <text x="590" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0284c7">Modular Monolith / 模块化单体</text>
+      <rect x="830" y="0" width="460" height="30" rx="6" fill="#fff7ed"/>
+      <text x="1060" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ea580c">Microservice / 微服务</text>
+    </g>
+
+    <!-- Row 1: Deployment -->
+    <g transform="translate(20, 80)">
+      <rect x="0" y="0" width="350" height="24" fill="#f1f5f9" rx="3"/>
+      <text x="15" y="16" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1e293b">Deployment / 部署</text>
+      <text x="360" y="16" font-family="Arial, sans-serif" font-size="11" fill="#0284c7">1 process, 1 deploy / 单进程单部署</text>
+      <text x="830" y="16" font-family="Arial, sans-serif" font-size="11" fill="#ea580c">4 processes (Gateway + 3 services)</text>
+    </g>
+
+    <!-- Row 2: Communication -->
+    <g transform="translate(20, 108)">
+      <rect x="0" y="0" width="350" height="24" fill="#ffffff" rx="3"/>
+      <text x="15" y="16" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1e293b">Communication / 通信</text>
+      <text x="360" y="16" font-family="Arial, sans-serif" font-size="11" fill="#0284c7">In-memory (IEventPublisher)</text>
+      <text x="830" y="16" font-family="Arial, sans-serif" font-size="11" fill="#ea580c">HTTP (HttpClient + REST endpoints)</text>
+    </g>
+
+    <!-- Row 3: Database -->
+    <g transform="translate(20, 136)">
+      <rect x="0" y="0" width="350" height="24" fill="#f1f5f9" rx="3"/>
+      <text x="15" y="16" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1e293b">Database / 数据库</text>
+      <text x="360" y="16" font-family="Arial, sans-serif" font-size="11" fill="#0284c7">Shared SQLite files per module</text>
+      <text x="830" y="16" font-family="Arial, sans-serif" font-size="11" fill="#ea580c">Each service owns its own DB</text>
+    </g>
+
+    <!-- Row 4: Fault -->
+    <g transform="translate(20, 164)">
+      <rect x="0" y="0" width="350" height="24" fill="#ffffff" rx="3"/>
+      <text x="15" y="16" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1e293b">Fault Isolation / 故障隔离</text>
+      <text x="360" y="16" font-family="Arial, sans-serif" font-size="11" fill="#0284c7">One crash = all down / 一崩全崩</text>
+      <text x="830" y="16" font-family="Arial, sans-serif" font-size="11" fill="#ea580c">Independent / 服务独立互不影响</text>
+    </g>
+
+    <!-- Row 5: Code -->
+    <g transform="translate(20, 192)">
+      <rect x="0" y="0" width="350" height="24" fill="#f1f5f9" rx="3"/>
+      <text x="15" y="16" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1e293b">Code Duplication / 代码重复</text>
+      <text x="360" y="16" font-family="Arial, sans-serif" font-size="11" fill="#0284c7">One copy shared / 一份代码共享</text>
+      <text x="830" y="16" font-family="Arial, sans-serif" font-size="11" fill="#ea580c">Each service has its own copy</text>
+    </g>
+  </g>
+
+  <!-- ==================== PROCESS FLOW ==================== -->
+  <g transform="translate(40, 850)">
+    <rect x="0" y="0" width="640" height="160" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="320" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">Event Flow: Create Order / 创建订单事件流</text>
+
+    <g transform="translate(20, 38)">
+      <circle cx="8" cy="8" r="6" fill="#a855f7"/>
+      <text x="25" y="12" font-family="Arial, sans-serif" font-size="11" fill="#1e293b">Monolith: POST /api/orders</text>
+      <text x="270" y="12" font-family="Arial, sans-serif" font-size="10" fill="#64748b">-> InMemoryEventPublisher.PublishAsync(OrderCreatedEvent)</text>
+    </g>
+    <g transform="translate(20, 60)">
+      <circle cx="8" cy="8" r="6" fill="#22c55e"/>
+      <text x="25" y="12" font-family="Arial, sans-serif" font-size="11" fill="#1e293b">Monolith: OrderCreatedHandler.HandleAsync()</text>
+      <text x="355" y="12" font-family="Arial, sans-serif" font-size="10" fill="#64748b">-> InventoryModuleApi.ReserveStockAsync()</text>
+    </g>
+    <g transform="translate(20, 90)">
+      <circle cx="8" cy="8" r="6" fill="#a855f7"/>
+      <text x="25" y="12" font-family="Arial, sans-serif" font-size="11" fill="#1e293b">Microservice: POST /api/orders -> Orders.Api :5001</text>
+    </g>
+    <g transform="translate(20, 112)">
+      <circle cx="8" cy="8" r="6" fill="#0ea5e9"/>
+      <text x="25" y="12" font-family="Arial, sans-serif" font-size="11" fill="#1e293b">Microservice: HttpClient POST</text>
+      <text x="265" y="12" font-family="Arial, sans-serif" font-size="10" fill="#64748b">-> Inventory.Api:5002/api/inventory/events/order-created</text>
+    </g>
+    <g transform="translate(20, 134)">
+      <circle cx="8" cy="8" r="6" fill="#22c55e"/>
+      <text x="25" y="12" font-family="Arial, sans-serif" font-size="11" fill="#1e293b">Microservice: InventoryController.HandleOrderCreated()</text>
+      <text x="405" y="12" font-family="Arial, sans-serif" font-size="10" fill="#64748b">-> Product.ReserveStock()</text>
+    </g>
+  </g>
+
+  <!-- ==================== LEGEND ==================== -->
+  <g transform="translate(720, 850)">
+    <rect x="0" y="0" width="640" height="160" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="320" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#64748b">LEGEND / 图例</text>
+
+    <rect x="20" y="38" width="30" height="15" rx="4" fill="#a855f7"/>
+    <text x="60" y="50" font-family="Arial, sans-serif" font-size="11" fill="#1e293b">Orders / 订单模块</text>
+
+    <rect x="200" y="38" width="30" height="15" rx="4" fill="#22c55e"/>
+    <text x="240" y="50" font-family="Arial, sans-serif" font-size="11" fill="#1e293b">Inventory / 库存模块</text>
+
+    <rect x="400" y="38" width="30" height="15" rx="4" fill="#f97316"/>
+    <text x="440" y="50" font-family="Arial, sans-serif" font-size="11" fill="#1e293b">Shipping / 物流模块</text>
+
+    <rect x="20" y="65" width="30" height="15" rx="4" fill="#3b82f6"/>
+    <text x="60" y="77" font-family="Arial, sans-serif" font-size="11" fill="#1e293b">Shared / 共享层</text>
+
+    <rect x="200" y="65" width="30" height="15" rx="4" fill="#0ea5e9"/>
+    <text x="240" y="77" font-family="Arial, sans-serif" font-size="11" fill="#1e293b">Gateway / 网关</text>
+
+    <rect x="400" y="65" width="30" height="15" rx="4" fill="#3b82f6"/>
+    <text x="440" y="77" font-family="Arial, sans-serif" font-size="11" fill="#1e293b">Database / 数据库</text>
+
+    <!-- Tech stack -->
+    <text x="320" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#64748b">TECH STACK / 技术栈</text>
+
+    <g transform="translate(20, 115)">
+      <rect x="0" y="0" width="130" height="28" rx="6" fill="#eff6ff" stroke="#3b82f6" stroke-width="1"/>
+      <text x="65" y="18" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#2563eb">.NET 10 / ASP.NET Core</text>
+    </g>
+    <g transform="translate(165, 115)">
+      <rect x="0" y="0" width="130" height="28" rx="6" fill="#eff6ff" stroke="#3b82f6" stroke-width="1"/>
+      <text x="65" y="18" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#2563eb">EF Core + SQLite</text>
+    </g>
+    <g transform="translate(310, 115)">
+      <rect x="0" y="0" width="130" height="28" rx="6" fill="#f0f9ff" stroke="#0ea5e9" stroke-width="1"/>
+      <text x="65" y="18" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#0284c7">YARP Gateway</text>
+    </g>
+    <g transform="translate(455, 115)">
+      <rect x="0" y="0" width="160" height="28" rx="6" fill="#f0fdf4" stroke="#22c55e" stroke-width="1"/>
+      <text x="80" y="18" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#16a34a">Docker Compose</text>
+    </g>
+  </g>
+
+</svg>

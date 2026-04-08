@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  gateway:
+    build:
+      context: ./ApiGateway
+    ports:
+      - "5000:5000"
+    depends_on:
+      - orders-api
+      - inventory-api
+      - shipping-api
+
+  orders-api:
+    build:
+      context: ./Services/Orders.Api
+    ports:
+      - "5001:5001"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ServiceUrls__InventoryApi=http://inventory-api:5002
+
+  inventory-api:
+    build:
+      context: ./Services/Inventory.Api
+    ports:
+      - "5002:5002"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+
+  shipping-api:
+    build:
+      context: ./Services/Shipping.Api
+    ports:
+      - "5003:5003"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
